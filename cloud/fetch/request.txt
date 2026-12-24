@@ -74,3 +74,5 @@ t74_*_L16_*
 t74_*_L16_*
 # 2026-12-24, 21:13 UTC by the clock: T113, radii 64 and 96 (eight jobs, submitted 21:03 UTC from 66ac33df). The short ones first; fetch again for the long walks.
 t113_*
+# 2026-12-24, 22:00 UTC by the clock: T113, second fetch, for the walks still running at 21:13 (turn 1 at radius 64 and both walks at radius 96; the turn-1 walk at 96 is due about 04:00 UTC on 25 December, so a third fetch follows).
+t113_walk_*
