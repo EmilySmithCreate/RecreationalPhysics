@@ -1,0 +1,15 @@
+# T113: a steady release at one point of the face-diagonal web (how the height falls with distance, and how
+# fast a change arrives). Registered 24 December 2026 in the working-copy repository
+# (github.com/EmilySmithCreate/PhaseChangingReality, PREREGISTRATION.md, "T113"); the pointer and the
+# commit that holds the registration and the held-out numbers are in this repository's PREREGISTRATION.md.
+# Radii 16 to 48 ran on the laptop. These eight are radius 64 and the held-out radius 96, four rules each.
+# Nothing in the kernel is random: no seeds. One vCPU and 2 GB each; the longest (walk, turn 1, radius 96,
+# 17,162 ticks) is a few hours by the laptop's clock.
+run_falloff t113_wave_steady_r064
+run_falloff t113_wave_vib_r064
+run_falloff t113_walk_q025_r064
+run_falloff t113_walk_q100_r064
+run_falloff t113_wave_steady_r096
+run_falloff t113_wave_vib_r096
+run_falloff t113_walk_q025_r096
+run_falloff t113_walk_q100_r096

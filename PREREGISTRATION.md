@@ -10448,3 +10448,20 @@ Every cell is scored: every replica ends at least 98.9 % flat. **Verdict: FASTER
 **The Klein relative** at L = 8, 12 and 16: a strict dip at every λ (644, 2,388 and 5,156 valid neighbours, none downhill, none level); its wall is 20.4, 21.0 and 21.6 at λ = 1.10, 1.25 and 1.40, the same at every length; its energy above the flat sheet is 3.2, 8.0 and 12.8, which is 32(λ − 1), the same at every length. **The control tube:** no downhill move, 2L level moves at every λ (the tube's family of equal-energy shapes, Update 8 and piece 12; checked exact tonight, none of them is the tube renamed), and the cheapest uphill move 14.4, 12.0 and 8.0 at the three λ, the 12 of paper 1 at λ = 1.25.
 
 **Verdict of T102: KNOT.** The owner's inferred STORE fails: the Klein relative's energy does not grow with the rings' length. Ours holds on the word and on the energy (32(λ − 1) at every L) and fails on the wall: we wrote "no larger than the tube's 12" and it is 21, so the Klein knot is stuck harder than the tube, not more loosely. *Ours, exact:* in this toy the Klein store is a knot of fixed energy, one double column's worth, behind a wall of about 21 units; whether it is the double column's wiring is not read. *Nothing here is about the real universe.*
+
+## T113. A steady release at one point of the face-diagonal web (a pointer; registered 24 December 2026 in the working-copy repository, before any run)
+
+**Where it is registered.** This archive's numbering stops at T102; later tests, this one among them, are
+registered in the working-copy repository, `github.com/EmilySmithCreate/PhaseChangingReality` (created
+4 November 2026). T113's full text is in that repository's `PREREGISTRATION.md` under "T113": the question, the four
+rules, what is read and the verdict words, her prediction (inferred, hers to confirm), ours by hand, the
+reading of radii 16 to 48 (run there on the laptop), and **the numbers with ranges for the held-out radius
+96, written before these cloud runs were submitted**, at its commit `c628727`. One fact, one home: nothing
+of it is repeated here.
+
+**What this branch holds, and why.** The cloud machinery lives only in this repository, so the kernel
+(`src/graphity/falloff.py`), its checks (`tests/test_falloff.py`, 15 tests), the runner
+(`scripts/run_falloff.py`), the generator and reader, and the 24 configs (`configs/t113_*.json`) are copied
+here unchanged from that commit, and `cloud/queue/2026-12-24_t113.txt` submits the eight runs of radii 64
+and 96. Two of the small configs were run from this branch's copy before the push and gave the working
+copy's results byte for byte. The results are fetched here and are read and recorded in the working copy.
