@@ -72,3 +72,5 @@ t71_*_l16
 t74_*_L16_*
 # 2026-10-26, 22:31 by the clock: 44 of 54 T74 L16 runs fetched; the last 10 were still running at 21:46 UTC. Fetch again.
 t74_*_L16_*
+# 2026-12-24, 21:13 UTC by the clock: T113, radii 64 and 96 (eight jobs, submitted 21:03 UTC from 66ac33df). The short ones first; fetch again for the long walks.
+t113_*
